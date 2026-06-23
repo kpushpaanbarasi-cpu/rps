@@ -83,8 +83,8 @@
       localStorage.setItem('score',JSON.stringify(score));
            updatescore();
             document.querySelector('.js-result').innerHTML=result;
-            document.querySelector('.js-computer-move').innerHTML=`<div class="container"> <img src= "${thisMove}.png"class="move-icon"><br>you</div> 
-            <div class="container"><img src="${computerMove}.png"class="move-icon"><br>computer</div>`;
+            document.querySelector('.js-computer-move').innerHTML=`<div class="container"> <img src= "images/${thisMove}.png"class="move-icon"><br>you</div> 
+            <div class="container"><img src="images/${computerMove}.png"class="move-icon"><br>computer</div>`;
 
       
     }
